@@ -19,8 +19,11 @@ export const Route = createRootRoute({
         content: 'width=device-width, initial-scale=1',
       },
       {
-        title: 'TanStack Start Starter',
+        title: 'StackShop',
       },
+      {
+        description: 'A demo e-commerce site built with TanStack Router and React.',
+      }
     ],
     links: [
       {
